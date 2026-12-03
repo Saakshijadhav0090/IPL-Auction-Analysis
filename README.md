@@ -1,19 +1,19 @@
- Marketing Campaign Analysis
+IPL AUCTION ANALYSIS
+Project Overview
+This project focuses on analysing IPL auction data to understand player selections, team spending patterns, player prices and team-wise auction strategies.
 
- Project Overview
-This project focuses on analysing marketing campaign data to evaluate campaign performance, understand customer behaviour and identify opportunities to improve marketing effectiveness.
-
-The objective is to transform marketing data into meaningful insights that can support business decisions and campaign optimisation.
+The objective is to explore auction data and generate meaningful insights into team investments and player selection trends.
 
 Project Objectives
-- Analyse marketing campaign performance.
-- Understand customer engagement and response patterns.
-- Evaluate campaign effectiveness.
-- Identify trends in customer behaviour.
-- Explore factors influencing campaign outcomes.
-- Generate data-driven business recommendations.
+- Analyse IPL auction data.
+- Understand team-wise player selections.
+- Compare player auction prices.
+- Explore team spending patterns.
+- Identify high-value and expensive player purchases.
+- Analyse player categories and auction trends.
+- Generate data-driven insights.
 
- Tools & Technologies
+Tools & Technologies
 - Python
 - Pandas
 - NumPy
@@ -22,50 +22,49 @@ Project Objectives
 - Jupyter Notebook
 - Excel / SQL / Power BI (include only if used)
 
-Project Workflow
-
-1. Data Exploration
-- Imported and explored the marketing campaign dataset.
+ Project Workflow
+ 1. Data Exploration
+- Imported and explored the IPL auction dataset.
 - Examined dataset structure, columns and data types.
-- Identified important marketing performance variables.
+- Identified important player and auction-related variables.
 
 2. Data Cleaning
 - Checked missing and duplicate values.
 - Handled data inconsistencies where required.
 - Prepared the dataset for analysis.
 
-3.Exploratory Data Analysis
-Analysed relevant marketing metrics, such as:
-- Campaign responses
-- Customer demographics
-- Campaign performance
-- Customer engagement
-- Conversion patterns
-- Spending behaviour (if available)
+3. Exploratory Data Analysis
+Analysed relevant auction metrics, such as:
+- Player auction prices
+- Team-wise spending
+- Player selection patterns
+- Team composition
+- Player categories
+- Highest and lowest auction prices
 
  4. Data Visualisation
-Created charts and visualisations to identify trends, relationships and patterns in marketing campaign data.
+Created charts and visualisations to identify patterns and trends in IPL auction data.
 
 Key Findings
 Add the actual findings from your analysis here.
 
 Business Insights & Recommendations
-Add recommendations based on your analysis, such as opportunities to improve campaign performance, customer targeting and marketing effectiveness.
+Add insights based on team spending, player prices and auction strategies.
 
 Project Files
 - Analysis notebook
 - Original dataset
 - Cleaned dataset, if available
-- Dashboard or SQL files, if applicable
+- SQL queries or dashboard files, if applicable
 
 Skills Demonstrated
 - Data Cleaning
 - Exploratory Data Analysis
 - Data Visualisation
-- Marketing Analytics
-- Customer Behaviour Analysis
+- Python
 - Data Interpretation
+- Analytical Thinking
 - Business Insights
 
- Author
+## Author
 MCA Graduate | Aspiring Business Analyst & Data Analyst
